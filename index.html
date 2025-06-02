@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <title>Frontend Mentor | Shortly URL shortening API Challenge</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <nav class="nav">
+      <div class="nav__logo">
+        <img src="./images/logo.svg" alt="Shortly">
+      </div>
+      
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__list">
+          <li class="nav__item">
+            <a href="#" class="nav__link">Features</a>
+          </li>
+          <li class="nav__item">
+            <a href="#" class="nav__link">Pricing</a>
+          </li>
+          <li class="nav__item">
+            <a href="#" class="nav__link">Resources</a>
+          </li>
+        </ul>
+        
+        <div class="nav__auth">
+          <a href="#" class="nav__login">Login</a>
+          <a href="#" class="btn btn--primary nav__signup">Sign Up</a>
+        </div>
+      </div>
+      
+      <div class="nav__toggle" id="nav-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main -->
+  <main class="main">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero__content">
+        <h1 class="hero__title">More than just shorter links</h1>
+        <p class="hero__description">
+          Build your brand's recognition and get detailed insights
+          on how your links are performing.
+        </p>
+        <a href="#shorten" class="btn btn--primary btn--large">Get Started</a>
+      </div>
+      <div class="hero__image">
+        <img src="./images/illustration-working.svg" alt="Person working">
+      </div>
+    </section>
+
+    <!-- URL Shortening Section -->
+    <section class="shorten" id="shorten">
+      <div class="shorten__container">
+        <form class="shorten__form" id="shorten-form">
+          <div class="shorten__input-group">
+            <input 
+              type="url" 
+              class="shorten__input" 
+              id="url-input"
+              placeholder="Shorten a link here..."
+              required
+            >
+            <span class="shorten__error" id="error-message">Please add a link</span>
+          </div>
+          <button type="submit" class="btn btn--primary shorten__btn">Shorten It!</button>
+        </form>
+      </div>
+      
+      <!-- Shortened Links -->
+      <div class="shortened-links" id="shortened-links">
+        <!-- Dynamic content will be inserted here -->
+      </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="stats">
+      <div class="stats__header">
+        <h2 class="stats__title">Advanced Statistics</h2>
+        <p class="stats__description">
+          Track how your links are performing across the web with our
+          advanced statistics dashboard.
+        </p>
+      </div>
+      
+      <div class="stats__cards">
+        <div class="stats__card">
+          <div class="stats__icon">
+            <img src="./images/icon-brand-recognition.svg" alt="Brand Recognition">
+          </div>
+          <h3 class="stats__card-title">Brand Recognition</h3>
+          <p class="stats__card-description">
+            Boost your brand recognition with each click. Generic links don't
+            mean a thing. Branded links help instil confidence in your content.
+          </p>
+        </div>
+        
+        <div class="stats__card">
+          <div class="stats__icon">
+            <img src="./images/icon-detailed-records.svg" alt="Detailed Records">
+          </div>
+          <h3 class="stats__card-title">Detailed Records</h3>
+          <p class="stats__card-description">
+            Gain insights into who is clicking your links. Knowing when and where
+            people engage with your content helps inform better decisions.
+          </p>
+        </div>
+        
+        <div class="stats__card">
+          <div class="stats__icon">
+            <img src="./images/icon-fully-customizable.svg" alt="Fully Customizable">
+          </div>
+          <h3 class="stats__card-title">Fully Customizable</h3>
+          <p class="stats__card-description">
+            Improve brand awareness and content discoverability through customizable
+            links, supercharging audience engagement.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+      <h2 class="cta__title">Boost your links today</h2>
+      <a href="#shorten" class="btn btn--primary btn--large">Get Started</a>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__content">
+      <div class="footer__logo">
+        <img src="./images/logo.svg" alt="Shortly">
+      </div>
+      
+      <div class="footer__links">
+        <div class="footer__column">
+          <h4 class="footer__title">Features</h4>
+          <ul class="footer__list">
+            <li><a href="#" class="footer__link">Link Shortening</a></li>
+            <li><a href="#" class="footer__link">Branded Links</a></li>
+            <li><a href="#" class="footer__link">Analytics</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer__column">
+          <h4 class="footer__title">Resources</h4>
+          <ul class="footer__list">
+            <li><a href="#" class="footer__link">Blog</a></li>
+            <li><a href="#" class="footer__link">Developers</a></li>
+            <li><a href="#" class="footer__link">Support</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer__column">
+          <h4 class="footer__title">Company</h4>
+          <ul class="footer__list">
+            <li><a href="#" class="footer__link">About</a></li>
+            <li><a href="#" class="footer__link">Our Team</a></li>
+            <li><a href="#" class="footer__link">Careers</a></li>
+            <li><a href="#" class="footer__link">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer__social">
+        <a href="#" class="footer__social-link">
+          <img src="./images/icon-facebook.svg" alt="Facebook">
+        </a>
+        <a href="#" class="footer__social-link">
+          <img src="./images/icon-twitter.svg" alt="Twitter">
+        </a>
+        <a href="#" class="footer__social-link">
+          <img src="./images/icon-pinterest.svg" alt="Pinterest">
+        </a>
+        <a href="#" class="footer__social-link">
+          <img src="./images/icon-instagram.svg" alt="Instagram">
+        </a>
+      </div>
+    </div>
+    
+    <div class="attribution">
+      Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>.
+      Coded by <a href="#">Ayokanmi Adejola</a>.
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
