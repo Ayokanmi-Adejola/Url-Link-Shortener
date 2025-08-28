@@ -1,4 +1,4 @@
-# Frontend Mentor - Shortly URL Shortening API Challenge Solution
+# Shortly URL Shortening API Challenge Solution
 
 This is a complete solution to the [Shortly URL shortening API Challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/url-shortening-api-landing-page-2ce3ob-G). Frontend Mentor challenges help you improve your coding skills by building realistic projects.
 
