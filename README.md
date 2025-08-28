@@ -2,22 +2,7 @@
 
 This is a complete solution to the [Shortly URL shortening API Challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/url-shortening-api-landing-page-2ce3ob-G). Frontend Mentor challenges help you improve your coding skills by building realistic projects.
 
-
-## Table of contents
-
-- [Overview](#overview)
-  - [The challenge](#the-challenge)
-  - [Features](#features)
-- [My process](#my-process)
-  - [Built with](#built-with)
-  - [What I learned](#what-i-learned)
-  - [Continued development](#continued-development)
-  - [Useful resources](#useful-resources)
-- [Getting Started](#getting-started)
-  - [Installation](#installation)
-  - [Usage](#usage)
-- [API Integration](#api-integration)
-- [Author](#author)
+![Design preview for the Shortly URL shortening API coding challenge](./design/desktop-preview.jpg)
 
 ## Overview
 
@@ -33,7 +18,6 @@ Users should be able to:
   - The `input` field is empty
   - The URL format is invalid
 
-![Design preview for the Shortly URL shortening API coding challenge](./design/desktop-preview.jpg)
 
 ### Features
 
@@ -190,7 +174,3 @@ The application attempts to use real URL shortening services in this order:
 - Uses `api.allorigins.win` as a CORS proxy
 - Graceful degradation to demo mode when needed
 - Clear user notification when in demo mode
-
-## Author
-
-**Frontend Mentor**: [@Ayokanmi-Adejola](https://www.frontendmentor.io/profile/Ayokanmi-Adejola)
